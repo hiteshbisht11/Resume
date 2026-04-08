@@ -1,0 +1,9 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'resume.blg'
+[26] biber:342> INFO - === Tue Apr  7, 2026, 17:37:32
+[33] Biber.pm:421> INFO - Reading 'resume.bcf'
+[58] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[63] bbl.pm:676> INFO - Writing 'resume.bbl' with encoding 'UTF-8'
+[63] bbl.pm:779> INFO - Output to resume.bbl
+[63] Biber.pm:132> WARN - The file 'resume.bcf' does not contain any citations!
+[63] Biber.pm:134> INFO - WARNINGS: 1

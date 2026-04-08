@@ -1,0 +1,135 @@
+%%%%%%%%%%%%%%%%%
+% This is an example CV created using altacv.cls (v1.1.4, 27 July 2018) written by
+% LianTze Lim (liantze@gmail.com), based on the
+% Cv created by BusinessInsider at http://www.businessinsider.my/a-sample-resume-for-marissa-mayer-2016-7/?r=US&IR=T
+%
+%% It may be distributed and/or modified under the
+%% conditions of the LaTeX Project Public License, either version 1.3
+%% of this license or (at your option) any later version.
+%% The latest version of this license is in
+%%    http://www.latex-project.org/lppl.txt
+%% and version 1.3 or later is part of all distributions of LaTeX
+%% version 2003/12/01 or later.
+%%%%%%%%%%%%%%%%
+
+\documentclass[10pt,a4paper]{altacv}
+
+% Change the page layout if you need to
+\geometry{left=9mm,right=7cm,marginparwidth=5.5cm,marginparsep=8mm,top=1cm,bottom=1cm}
+
+\usepackage[
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue,
+  citecolor=blue,
+  pdfborder={0 0 0}
+]{hyperref}
+
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato}
+
+% Colour scheme
+\definecolor{VividPurple}{HTML}{008080}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{heading}{VividPurple}
+\colorlet{accent}{VividPurple}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+\renewcommand{\itemmarker}{{\small\textbullet}}
+\renewcommand{\ratingmarker}{\faCircle}
+
+\addbibresource{sample.bib}
+
+\begin{document}
+\name{Hitesh Bisht}
+\tagline{MLOps Engineer}
+\personalinfo{%
+  \email{\href{mailto:hbisht1110@gmail.com}{\textcolor{SlateGrey}{hbisht1110@gmail.com}}}
+  \phone{\href{tel:+91-7668064366}{\textcolor{SlateGrey}{+91-7668064366}}}
+  \linkedin{\href{https://www.linkedin.com/in/hitesh-bisht-277211217/}{\textcolor{SlateGrey}{linkedin.com/in/hitesh-bisht-277211217}}}
+}
+
+\begin{fullwidth}
+\makecvheader
+\end{fullwidth}
+
+\AtBeginEnvironment{itemize}{\small}
+
+\vspace{-2.5mm}
+
+%% ---- ABOUT ME ----
+\cvsection[page1sidebar]{Summary}
+\textbf{Software Engineer with 2+ years of experience in ML infrastructure -- spanning model deployment, evaluation, optimization, data processing, and debugging production issues. Specialized in building and maintaining scalable ML systems that handle high-throughput inference workloads. Experienced in triaging and resolving system issues, conducting design and code reviews, and implementing solutions across the ML stack. Passionate about model optimization, observability, and safe model rollout at scale.}
+
+\vspace{-1mm}
+
+%% ---- EXPERIENCE ----
+\cvsection{Experience}
+
+% ---- Zzazz.ai ----
+\cvevent{MLOps Engineer \hfill Bangalore, India}{Zzazz.ai}{Aug 2025 -- Present}{}
+
+\vspace{-0.5mm}
+
+\vspace{-0.5mm}
+\textbf{Observability Platform:}
+\begin{itemize}
+  \item Built an end-to-end observability platform for \textbf{30+ ML services} using \textbf{Prometheus}, \textbf{Grafana}, and \textbf{OpenTelemetry}.
+  \item Instrumented \textbf{request count, failure rate, API \& upstream latency}; added structured logs and \textbf{Grafana} dashboards, reducing MTTD for production incidents.
+  \item Added \textbf{per-step latency tracing} via \textbf{OpenTelemetry} to surface bottlenecks; set \textbf{Alertmanager} thresholds on critical inference paths.
+  \item Built a \textbf{shadow deployment framework} to compare candidate vs.\ production model outputs, alerting on significant deviations for zero-downtime rollouts.
+  \item Implemented \textbf{automated service health checks} to continuously test ML service endpoints; routing failure alerts to \textbf{Slack} for immediate incident response.
+\end{itemize}
+
+\textbf{Model Microservices Platform:}
+\begin{itemize}
+  \item Architected and deployed \textbf{30+ machine learning models} serving \textbf{\textasciitilde500K inference requests} per day across multiple internal teams.
+  \item Containerized models using \textbf{Docker \& Kubernetes}, achieving \textbf{99.5\% service availability} and enabling horizontal auto-scaling from \textbf{2 \textrightarrow{} 20} pods based on traffic spikes.
+  \item Reduced inference latency by \textbf{75\% (800ms \textrightarrow{} 200ms avg response time)} through optimized CPU/memory allocation and HPA tuning.
+\end{itemize}
+
+\vspace{-0.5mm}
+\textbf{Signal Automation:}
+\begin{itemize}
+  \item Architected a message-driven pipeline \textbf{(FastAPI + RabbitMQ)} processing \textbf{50K+ publisher URLs daily}.
+  \item Reduced publisher onboarding time from \textbf{3--5 days to under 6 hours (85\% reduction)}.
+  \item Migrated inference workloads from \textbf{GPU to optimized CPU instances}, reducing infrastructure cost by \textbf{42\% annually (\textasciitilde{}INR 18--22 Lakhs saved per year)} while maintaining SLA.
+\end{itemize}
+
+\vspace{0.5mm}
+
+% ---- Gauge Data Solutions ----
+\cvevent{Software Engineer \hfill Noida, India}{Gauge Data Solutions Pvt Ltd}{Oct 2024 -- Aug 2025}{}
+
+\vspace{-0.5mm}
+\textbf{Crawlers:}
+\begin{itemize}
+  \item Architected scalable pipelines collecting data from \textbf{20+ court portals}, processing \textbf{50K--70K documents weekly (\textasciitilde{}3M annually)}.
+  \item Improved scraping success rate from \textbf{78\% to 94\%} by implementing retry/backoff strategies.
+\end{itemize}
+
+\vspace{-0.5mm}
+\textbf{Microservices \& APIs:}
+\begin{itemize}
+  \item Developed REST APIs handling \textbf{100K+} internal requests per day.
+  \item Reduced data validation errors by \textbf{35\%} through schema enforcement and automated checks.
+\end{itemize}
+
+\vspace{0.5mm}
+
+% ---- KaveoSoft ----
+\cvevent{Software Engineer (Intern) \hfill Noida (Remote)}{KaveoSoft Innovations Pvt Ltd}{Nov 2023 -- Sept 2024}{}
+
+\vspace{-0.5mm}
+\textbf{EFT Transaction:}
+\begin{itemize}
+  \item Contributed to EFT transaction workflows handling \textbf{10K+ daily transactions}.
+  \item Enhanced transaction validation accuracy by \textbf{25\%}, reducing reconciliation issues.
+  \item Maintained \textbf{zero high-severity production incidents} during tenure.
+\end{itemize}
+
+\clearpage
+\end{document}
