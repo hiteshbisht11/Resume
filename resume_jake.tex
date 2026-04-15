@@ -1,0 +1,179 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks, allcolors=black]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Hitesh Bisht} \\ \vspace{1pt}
+    \small +91-7668064366 $|$
+    \href{mailto:hbisht1110@gmail.com}{\underline{hbisht1110@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/hitesh-bisht-277211217/}{\underline{linkedin.com/in/hitesh-bisht-277211217}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+  \small{Software Engineer with 2+ years of experience in ML infrastructure -- spanning model deployment, evaluation, optimization, data processing, and debugging production issues. Specialized in building and maintaining scalable ML systems that handle high-throughput inference workloads. Experienced in triaging and resolving system issues, conducting design and code reviews, and implementing solutions across the ML stack.}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Graphic Era Hill University}{Bhimtal, Uttarakhand}
+      {B.Tech in Computer Science and Engineering -- CGPA: 8.5}{2020 -- 2024}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {MLOps Engineer}{Aug 2025 -- Present}
+      {Zzazz.ai}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Built an end-to-end observability platform for \textbf{30+ ML services} using \textbf{Prometheus}, \textbf{Grafana}, and \textbf{OpenTelemetry}; added structured logs and dashboards, reducing MTTD for production incidents.}
+        \resumeItem{Added \textbf{per-step latency tracing} to surface bottlenecks; set \textbf{Alertmanager} thresholds on critical inference paths and routed failure alerts to \textbf{Slack} for immediate incident response.}
+        \resumeItem{Designed a \textbf{shadow deployment framework} to compare candidate vs.\ production model outputs, alerting on significant deviations for zero-downtime rollouts.}
+        \resumeItem{Deployed \textbf{30+ ML models} serving \textbf{\textasciitilde500K inference requests/day}; containerized with \textbf{Docker \& Kubernetes}, achieving \textbf{99.5\% availability} and auto-scaling from 2 to 20 pods on traffic spikes.}
+        \resumeItem{Reduced inference latency by \textbf{75\% (800ms $\rightarrow$ 200ms)} through optimized CPU/memory allocation and HPA tuning.}
+        \resumeItem{Designed a message-driven pipeline \textbf{(RabbitMQ)} processing \textbf{50K+ publisher URLs daily}.}
+        \resumeItem{Built a multi-stage ML classification pipeline combining a \textbf{scikit-learn URL classifier}, \textbf{multilingual sentence similarity (DistilUSE ONNX)}, and a \textbf{TensorFlow CV model} to automatically generate CSS selector rules for widget placement across arbitrary publisher websites.}
+        \resumeItem{Engineered a \textbf{Selenium-based headless DOM graph pipeline} (NetworkX) crawling publisher homepages, classifying article vs.\ non-article links via title-overlap scoring, and extracting placement container paths --- eliminating manual CSS rule authoring and cutting integration time from \textbf{3--5 days to under 6 hours (85\% reduction)}.}
+        \resumeItem{Migrated inference workloads from \textbf{GPU to optimized CPU instances}, reducing infrastructure cost by \textbf{42\% annually (\textasciitilde{}INR 18--22 Lakhs/year)} while maintaining SLA.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer}{Oct 2024 -- Aug 2025}
+      {Gauge Data Solutions Pvt Ltd}{Noida, India}
+      \resumeItemListStart
+        \resumeItem{Built scalable pipelines collecting data from \textbf{20+ court portals}, processing \textbf{50K--70K documents weekly (\textasciitilde{}3M annually)}.}
+        \resumeItem{Improved scraping success rate from \textbf{78\% to 94\%} by implementing retry/backoff strategies.}
+        \resumeItem{Developed REST APIs handling \textbf{100K+} internal requests per day.}
+        \resumeItem{Decreased data validation errors by \textbf{35\%} through schema enforcement and automated checks.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer Intern}{Nov 2023 -- Sept 2024}
+      {KaveoSoft Innovations Pvt Ltd}{Noida (Remote)}
+      \resumeItemListStart
+        \resumeItem{Contributed to EFT transaction workflows handling \textbf{10K+ daily transactions}.}
+        \resumeItem{Enhanced transaction validation accuracy by \textbf{25\%}, reducing reconciliation issues.}
+        \resumeItem{Maintained \textbf{zero high-severity production incidents} during tenure.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Real-Time Financial Risk Intelligence Platform} $|$ \emph{Python, LightGBM, Kafka, Redis, FastAPI, MLflow}}{}
+          \resumeItemListStart
+            \resumeItem{Designed a real-time transaction risk scoring API processing \textbf{1K--2K transactions/min} with \textbf{p95 latency under 150ms}.}
+            \resumeItem{Trained a fraud detection model \textbf{(LightGBM/XGBoost)} on \textbf{750K+} transactions achieving \textbf{PR-AUC: 0.89, Recall: 78\%} at 5\% false positive rate.}
+            \resumeItem{Engineered real-time behavioral features (transaction velocity, spend deviation, merchant risk score) with feature computation latency \textbf{$<$25ms} per request.}
+            \resumeItem{Implemented an online feature store using \textbf{Redis + Feast} supporting \textbf{200+ RPS} sustained inference throughput.}
+            \resumeItem{Built graph-based risk propagation using \textbf{NetworkX}, modeling \textbf{50K+ entity relationships}, improving fraud recall by \textbf{10\%}.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, PL/SQL} \\
+     \textbf{ML \& Data}{: PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, LightGBM} \\
+     \textbf{Infrastructure}{: Docker, Kubernetes, GitLab Pipelines, Jenkins, Airflow} \\
+     \textbf{Observability}{: Prometheus, Grafana, OpenTelemetry, Alertmanager} \\
+     \textbf{Databases}{: PostgreSQL, MongoDB, Redis, Elasticsearch, Oracle} \\
+     \textbf{Frameworks \& Tools}{: FastAPI, RabbitMQ, MLflow, Feast, NetworkX}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.5)  8 APR 2026 16:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.5)  15 APR 2026 06:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1007,25 +1007,25 @@ Package hyperref Info: Link coloring ON on input line 46.
 \c@mv@tabular=\count465
 \c@mv@boldtabular=\count466
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/n' will be
-(Font)              scaled to size 24.88pt on input line 56.
+(Font)              scaled to size 24.88pt on input line 57.
 LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
-(Font)              scaled to size 24.88pt on input line 56.
+(Font)              scaled to size 24.88pt on input line 57.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/n' will be
-(Font)              scaled to size 12.0pt on input line 56.
+(Font)              scaled to size 12.0pt on input line 57.
 LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
-(Font)              scaled to size 12.0pt on input line 56.
+(Font)              scaled to size 12.0pt on input line 57.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/n' will be
-(Font)              scaled to size 8.0pt on input line 56.
+(Font)              scaled to size 8.0pt on input line 57.
 LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
-(Font)              scaled to size 8.0pt on input line 56.
+(Font)              scaled to size 8.0pt on input line 57.
 LaTeX Font Info:    Trying to load font information for U+fontawesomeone on inp
-ut line 56.
+ut line 57.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/fontawesome/ufontawesomeone.fd
 File: ufontawesomeone.fd 2016/05/22 Font definitions for U/fontawesomeone.
 )
 LaTeX Font Info:    Trying to load font information for U+fontawesometwo on inp
-ut line 56.
+ut line 57.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/fontawesome/ufontawesometwo.fd
 File: ufontawesometwo.fd 2016/05/22 Font definitions for U/fontawesometwo.
@@ -1039,6 +1039,8 @@ LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
 (Font)              scaled to size 10.0pt on input line 5.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/n' will be
 (Font)              scaled to size 9.0pt on input line 5.
+LaTeX Font Info:    Font shape `T1/lato-TLF/m/n' will be
+(Font)              scaled to size 8.5pt on input line 11.
 LaTeX Font Info:    Trying to load font information for TS1+lato-TLF on input l
 ine 12.
 
@@ -1048,13 +1050,28 @@ File: TS1lato-TLF.fd 2019/06/24 Font definitions for TS1/lato-TLF.
 LaTeX Font Info:    Font shape `TS1/lato-TLF/m/n' will be
 (Font)              scaled to size 9.0pt on input line 12.
 LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
-(Font)              scaled to size 9.0pt on input line 12.
+(Font)              scaled to size 8.5pt on input line 12.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/it' will be
 (Font)              scaled to size 9.0pt on input line 26.
+LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
+(Font)              scaled to size 9.0pt on input line 32.
 )
 LaTeX Font Info:    Font shape `TS1/lato-TLF/b/n' will be
-(Font)              scaled to size 9.0pt on input line 90.
- [1
+(Font)              scaled to size 8.5pt on input line 90.
+
+! Misplaced alignment tab character &.
+<argument> Supreme Court &
+                           High Court
+l.112 ...r for \textbf{Supreme Court & High Court}
+                                                   portals, extracting judge...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+[1
 
 {/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/loc
 al/texlive/2026/texmf-dist/fonts/enc/dvips/lato/a_cl4kdn.enc}{/usr/local/texliv
@@ -1072,11 +1089,11 @@ Package logreq Info: Writing requests to 'resume.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33296 strings out of 467349
- 664426 string characters out of 5415642
- 1542704 words of memory out of 5000000
- 61909 multiletter control sequences out of 15000+600000
- 919037 words of font info for 70 fonts, out of 8000000 for 9000
+ 33301 strings out of 467349
+ 664538 string characters out of 5415642
+ 1543667 words of memory out of 5000000
+ 61911 multiletter control sequences out of 15000+600000
+ 963950 words of font info for 75 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  117i,5n,121p,1199b,852s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/fontawesome/FontAwesom
@@ -1084,10 +1101,10 @@ e.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/typoland/lato/Lato-Bold.p
 fb></usr/local/texlive/2026/texmf-dist/fonts/type1/typoland/lato/Lato-Italic.pf
 b></usr/local/texlive/2026/texmf-dist/fonts/type1/typoland/lato/Lato-Regular.pf
 b>
-Output written on resume.pdf (1 page, 108987 bytes).
+Output written on resume.pdf (1 page, 109823 bytes).
 PDF statistics:
- 53 PDF objects out of 1000 (max. 8388607)
- 38 compressed objects within 1 object stream
+ 55 PDF objects out of 1000 (max. 8388607)
+ 40 compressed objects within 1 object stream
  2 named destinations out of 1000 (max. 500000)
  13 words of extra memory for PDF output out of 10000 (max. 10000000)
 

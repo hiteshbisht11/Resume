@@ -30,7 +30,7 @@
 \usepackage[default]{lato}
 
 % Colour scheme
-\definecolor{VividPurple}{HTML}{008080}
+\definecolor{VividPurple}{HTML}{000000}
 \definecolor{SlateGrey}{HTML}{2E2E2E}
 \definecolor{LightGrey}{HTML}{666666}
 \colorlet{heading}{VividPurple}
@@ -49,21 +49,21 @@
 \personalinfo{%
   \email{\href{mailto:hbisht1110@gmail.com}{\textcolor{SlateGrey}{hbisht1110@gmail.com}}}
   \phone{\href{tel:+91-7668064366}{\textcolor{SlateGrey}{+91-7668064366}}}
-  \linkedin{\href{https://www.linkedin.com/in/hitesh-bisht-277211217/}{\textcolor{SlateGrey}{linkedin.com/in/hitesh-bisht-277211217}}}
-}
+  \linkedin{\href{https://www.linkedin.com/in/hitesh-bisht-277211217/}{\textcolor{SlateGrey}{hitesh-bisht}}}
+  \github{\href{https://github.com/hiteshbisht11}{\textcolor{SlateGrey}{hiteshbisht11}}}
+  }
 
 \begin{fullwidth}
 \makecvheader
 \end{fullwidth}
 
-\AtBeginEnvironment{itemize}{\small}
+\AtBeginEnvironment{itemize}{\fontsize{8.5}{11}\selectfont}
 
 \vspace{-2.5mm}
 
 %% ---- ABOUT ME ----
 \cvsection[page1sidebar]{Summary}
-\textbf{Software Engineer with 2+ years of experience in ML infrastructure -- spanning model deployment, evaluation, optimization, data processing, and debugging production issues. Specialized in building and maintaining scalable ML systems that handle high-throughput inference workloads. Experienced in triaging and resolving system issues, conducting design and code reviews, and implementing solutions across the ML stack. Passionate about model optimization, observability, and safe model rollout at scale.}
-
+MLOps Engineer with 2+ years of experience building and operating scalable ML systems for high-throughput inference. Skilled in model deployment, monitoring, and optimization, with a focus on reliability, observability, and efficient production ML pipelines.
 \vspace{-1mm}
 
 %% ---- EXPERIENCE ----
@@ -81,12 +81,12 @@
   \item Instrumented \textbf{request count, failure rate, API \& upstream latency}; added structured logs and \textbf{Grafana} dashboards, reducing MTTD for production incidents.
   \item Added \textbf{per-step latency tracing} via \textbf{OpenTelemetry} to surface bottlenecks; set \textbf{Alertmanager} thresholds on critical inference paths.
   \item Built a \textbf{shadow deployment framework} to compare candidate vs.\ production model outputs, alerting on significant deviations for zero-downtime rollouts.
-  \item Implemented \textbf{automated service health checks} to continuously test ML service endpoints; routing failure alerts to \textbf{Slack} for immediate incident response.
+  % \item Implemented \textbf{automated service health checks} to continuously test ML service endpoints; routing failure alerts to \textbf{Slack} for immediate incident response.
 \end{itemize}
 
 \textbf{Model Microservices Platform:}
 \begin{itemize}
-  \item Architected and deployed \textbf{30+ machine learning models} serving \textbf{\textasciitilde500K inference requests} per day across multiple internal teams.
+  \item Led end-to-end deployment of \textbf{30+ ML models} serving \textbf{\textasciitilde500K inference requests} per day across multiple internal teams.
   \item Containerized models using \textbf{Docker \& Kubernetes}, achieving \textbf{99.5\% service availability} and enabling horizontal auto-scaling from \textbf{2 \textrightarrow{} 20} pods based on traffic spikes.
   \item Reduced inference latency by \textbf{75\% (800ms \textrightarrow{} 200ms avg response time)} through optimized CPU/memory allocation and HPA tuning.
 \end{itemize}
@@ -94,8 +94,9 @@
 \vspace{-0.5mm}
 \textbf{Signal Automation:}
 \begin{itemize}
-  \item Architected a message-driven pipeline \textbf{(FastAPI + RabbitMQ)} processing \textbf{50K+ publisher URLs daily}.
-  \item Reduced publisher onboarding time from \textbf{3--5 days to under 6 hours (85\% reduction)}.
+  \item Message-driven pipeline \textbf{(FastAPI + RabbitMQ)} processing \textbf{50K+ publisher URLs daily}.
+  \item Built an ML pipeline (scikit-learn, DistilUSE ONNX, TensorFlow) that auto-generates \textbf{DOM-path CSS selector rules} for pricing widget placement on publisher websites.
+  \item Crawled publisher homepages via \textbf{Selenium + NetworkX} to extract container paths, cutting integration time from \textbf{3--5 days to under 6 hours (85\% reduction)}.
   \item Migrated inference workloads from \textbf{GPU to optimized CPU instances}, reducing infrastructure cost by \textbf{42\% annually (\textasciitilde{}INR 18--22 Lakhs saved per year)} while maintaining SLA.
 \end{itemize}
 
@@ -107,14 +108,15 @@
 \vspace{-0.5mm}
 \textbf{Crawlers:}
 \begin{itemize}
-  \item Architected scalable pipelines collecting data from \textbf{20+ court portals}, processing \textbf{50K--70K documents weekly (\textasciitilde{}3M annually)}.
+  \item Scaled data pipelines aggregating from \textbf{20+ court portals}, processing \textbf{50K--70K documents weekly (\textasciitilde{}3M annually)}.
+  \item Built a dedicated crawler for \textbf{Supreme Court & High Court} portals, extracting judgements and cause lists for downstream legal analytics.
   \item Improved scraping success rate from \textbf{78\% to 94\%} by implementing retry/backoff strategies.
 \end{itemize}
 
 \vspace{-0.5mm}
 \textbf{Microservices \& APIs:}
 \begin{itemize}
-  \item Developed REST APIs handling \textbf{100K+} internal requests per day.
+  \item Developed REST APIs supporting \textbf{100K+} internal requests per day.
   \item Reduced data validation errors by \textbf{35\%} through schema enforcement and automated checks.
 \end{itemize}
 
@@ -126,7 +128,8 @@
 \vspace{-0.5mm}
 \textbf{EFT Transaction:}
 \begin{itemize}
-  \item Contributed to EFT transaction workflows handling \textbf{10K+ daily transactions}.
+  \item Developed and maintained EFT transaction processing modules handling \textbf{10K+ daily transactions}.
+  \item Designed and deployed a \textbf{Spring Boot} REST API for EFT transaction.
   \item Enhanced transaction validation accuracy by \textbf{25\%}, reducing reconciliation issues.
   \item Maintained \textbf{zero high-severity production incidents} during tenure.
 \end{itemize}
